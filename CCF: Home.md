@@ -1,1 +1,1 @@
-This is the Wiki for [SIR & SEIR Modeling (with Cleveland Clinic)](../../CCF)
+This is the Wiki for [SIR & SEIR Modeling (with Cleveland Clinic)](../CCF)
