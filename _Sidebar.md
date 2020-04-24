@@ -1,4 +1,4 @@
-[Home](home.md)
+[Home](Home.md)
 
 [Inputs](./inputs.md)
 
