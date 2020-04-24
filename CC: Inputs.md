@@ -1,6 +1,9 @@
 # Input Definitions & Notes
+
 **INPUT:**
-- The description of the input parameters for the `%EasyRun` Macro follow the macro definition in `COVID_19.sas` and are detailed in the table below:
+- The description of the input parameters for the `%EasyRun` Macro follow the macro definition in `COVID_19.sas` and are detailed in the table below.
+- Additional Notes:
+    - The Sigma input parameter only applies to the SEIR models and represents the amount of time units (days) during which the average patients is in the Exposed compartment before moving to the Infected compartment. Theoretically acceptable values range from 0 to infinity, non-inclusive. An arbitrarily small value close to 0, like 0.00001 on this time scale, means that patients moving from Susceptible to Exposed would then instantaneously move to Infected, effectively removing the Exposed compartment and changing the SEIR model to a SIR model. An arbitrarily large value close to infinity, like 10,000 on this time scale, means that patients spend such a long time in the Exposed compartment relative to the Infected compartment that the Infected curve also spreads out over a very long time with a very small peak, effectively neutralizing the pandemic.
 
 | Input Parameter | Label | Description | Example Input | Type of Parameter |
 | --- | --- | --- | --- | --- |
