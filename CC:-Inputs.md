@@ -28,7 +28,7 @@
 | ICUPercent                | Percentage of Hospitalized Patients Requiring ICU | Percentage of hospitalized patients who will require ICU | 0.45 | positional |
 | VentPErcent               | Percentage of Hospitalized Patients Requiring Ventilators | Percentage of hospitalized patients who will require Ventilators | 0.35 | positional |
 | FatalityRate              | Percentage of Hospitalized Patients who will Die | Percentage of hospitalized patients who will die | 0 | positional |
-| plots                     | Turns on Diagnotics Plots (yes/no) | Uses SAS PROC SGPLOT to creaet diagnostic plots for the current scenario | no | keyword |
+| plots                     | Turns on Diagnotics Plots (yes/no) | Uses SAS PROC SGPLOT to create diagnostic plots for the current scenario | no | keyword |
 | ECMO_RATE                 | Percentage of Hospitalized Patients Requiring ECMO | Default percent of total admissions that need ECMO | 0.03 | keyword |
 | DIAL_RATE                 | Percentage of Hospitalized Patients Requiring Dialysis | Default percent of admissions that need Dialysis | 0.05 | keyword |
 | plots                     | Display Plots (Yes/No) | YES/NO display plots in output | YES | keyword |
