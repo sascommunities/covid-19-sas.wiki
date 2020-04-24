@@ -1,6 +1,6 @@
-[Home](Home.md)
+[Home](Home)
 
-[Inputs](./Inputs.md)
+[Inputs](Inputs)
 
 [Outputs](./output.md)
 
