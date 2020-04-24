@@ -1,1 +1,1 @@
-Welcome to the covid-19-sas wiki!
+This is the Wiki for [SIR & SEIR Modeling (with Cleveland Clinic)](../../CCF)
