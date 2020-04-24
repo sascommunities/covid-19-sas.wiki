@@ -1,4 +1,4 @@
-[Home](./home.md)
+[Home](home.md)
 
 [Inputs](./inputs.md)
 
@@ -19,4 +19,3 @@
 - SEIR
     - Data Step
     - PROC (T)MODEL
-    
