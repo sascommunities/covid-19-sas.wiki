@@ -3,11 +3,11 @@ strict digraph {
 	rankdir=TD
 	node0 [label="<f0>Table: FIT_INPUT" shape=record]
 	node1 [label="Macro: %EasyRun" shape=diamond]
-	node2 [label="<f0>Table: INPUTS|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource" shape=record]
-	node3 [label="<f0>Table: SCENARIOS|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource" shape=record]
-	node4 [label="<f0>Table: MODEL_FINAL|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource" shape=record]
-	node5 [label="<f0>Table: FIT_PARMS|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource" shape=record]
-	node6 [label="<f0>Table: FIT_PRED|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource" shape=record]
+	node2 [label="<f0>Table: INPUTS|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource|<f2>Unique Row: Key" shape=record]
+	node3 [label="<f0>Table: SCENARIOS|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource|<f2>Unique Row: Key + Stage, Name" shape=record]
+	node4 [label="<f0>Table: MODEL_FINAL|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource|<f2>Unique Row: Key + ModelType, Date" shape=record]
+	node5 [label="<f0>Table: FIT_PARMS|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource|<f2>Unique Row: Key" shape=record]
+	node6 [label="<f0>Table: FIT_PRED|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource|<f2>Unique Row: Key + ModelType, Type, Date" shape=record]
 	node0:f0 -> node1
 	node1 -> node2:f0
 	node2:f1 -> node3:f1 [dir=none]

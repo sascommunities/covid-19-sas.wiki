@@ -2,29 +2,26 @@
 
 from graphviz import Digraph
 dot = Digraph(comment = 'Data Structure',strict=True)
-dot.attr(rankdir='LR')
+dot.attr(rankdir='TD')
 
 
-key='|<f1>Column: ScenarioIndex|<f2>Column: ScenarioUser|<f3>Column: ScenarioSource'
+#key='|<f1>Column: ScenarioIndex|<f2>Column: ScenarioUser|<f3>Column: ScenarioSource'
+key='|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource'
 
+
+dot.node('node0','<f0>Table: FIT_INPUT',shape='record')
 dot.node('node1','Macro: %EasyRun',shape='diamond')
-dot.node('node2','<f0>Table: INPUTS'+key,shape='record')
-dot.node('node3','<f0>Table: SCENARIOS'+key,shape='record')
-dot.node('node4','<f0>Table: MODEL_FINAL'+key,shape='record')
-dot.node('node5','<f0>Table: FIT_INPUT',shape='record')
-dot.node('node6','<f0>Table: FIT_PARMS'+key,shape='record')
-dot.node('node7','<f0>Table: FIT_PRED'+key,shape='record')
+dot.node('node2','<f0>Table: INPUTS'+key+'|<f2>Unique Row: Key',shape='record')
+dot.node('node3','<f0>Table: SCENARIOS'+key+'|<f2>Unique Row: Key + Stage, Name',shape='record')
+dot.node('node4','<f0>Table: MODEL_FINAL'+key+'|<f2>Unique Row: Key + ModelType, Date',shape='record')
+dot.node('node5','<f0>Table: FIT_PARMS'+key+'|<f2>Unique Row: Key',shape='record')
+dot.node('node6','<f0>Table: FIT_PRED'+key+'|<f2>Unique Row: Key + ModelType, Type, Date',shape='record')
 
-dot.edge('node1','node2')
-dot.edge('node1','node3')
-dot.edge('node1','node4')
-dot.edge('node1','node5')
-dot.edge('node1','node6')
-dot.edge('node1','node7')
-
-
-
-
+dot.edge('node0:f0','node1')
+for i in range(2,7):
+    dot.edge('node1','node'+str(i)+':f0')
+    if i<6:
+        dot.edge('node'+str(i)+':f'+str(1),'node'+str(i+1)+':f'+str(1),dir='none')
 
 # write the graphviz plot to an svg for inclusion in the /build/readme.md
 dot.format = 'SVG'
