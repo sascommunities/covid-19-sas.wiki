@@ -1,0 +1,6 @@
+// Table: FIT_INPUT
+strict digraph {
+	rankdir=TD
+	label="Table: FIT_INPUT" labelloc=t
+	node1 [label=<<table border="0" cellspacing="0"><tr><td border="1">Position</td><td border="1">Name</td><td border="1">Label</td><td border="1">Type</td></tr><tr><td border="1">1</td><td border="1">DATE</td><td border="1"></td><td border="1">Date</td></tr><tr><td border="1">2</td><td border="1">TIME</td><td border="1"></td><td border="1">Numeric</td></tr><tr><td border="1">3</td><td border="1">NEW_CASE_COUNT</td><td border="1"></td><td border="1">Numeric</td></tr><tr><td border="1">4</td><td border="1">CUMULATIVE_CASE_COUNT</td><td border="1"></td><td border="1">Numeric</td></tr></table>> shape=none]
+}
