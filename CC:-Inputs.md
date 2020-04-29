@@ -32,7 +32,7 @@
 | N_DAYS                    | Number of Days to Project | Number of days to project | 365 | keyword |
 | DiagnosedRate             | Hospitalization Rate Reduction (%) for Underdiagnosis | Factor to adjust admission_rate contributing to via MarketSharePercent I (see calculation for I) | 1.0 | keyword |
 | E                         | Number of Exposed Patients on Day 0 | Initial Number of Exposed (infected but not yet infectious) | 0 | keyword |
-| SIGMA                     | Days Exposed before Infected | Rate of latent individuals Exposed and transported to the infectious stage during each time period | 0.90 | keyword |
+| SIGMA                     | Days Exposed before Infected | Rate of latent individuals Exposed and transported to the infectious stage during each time period | 3 | keyword |
 | DAY_ZERO                  | Date of the First COVID-19 Case | Date of the first COVID-19 case | '13MAR2020'd | keyword |
 | BETA_DECAY                | Daily Reduction (%) of Beta | Factor (%) used for daily reduction of Beta | 0.0 | keyword |
 | ECMO_RATE                 | Percentage of Hospitalized Patients Requiring ECMO | Default percent of total admissions that need ECMO | 0.03 | keyword |
