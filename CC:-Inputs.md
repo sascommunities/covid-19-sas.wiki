@@ -16,6 +16,7 @@
 | KnownAdmits               | Number of Admitted Patients in Hospital of Interest on Day 0 | Number of COVID-19 patients at hospital of interest at Day 0, used to calculate the assumed number of Day 0 Infections | 10 | positional |
 | SocialDistancing          | Initial Social Distancing (% Reduction from Normal) | Baseline Social distancing (% reduction in social contact compared to normal activity) | 0 | positional |
 | ISOChangeDate             | Dates of Change in Social Distancing | Dates of changes from baseline in social distancing parameter | '31MAR2020'd:'06APR2020'd:'20APR2020'd:'01MAY2020'd | positional |
+| ISOChangeEvent            | Event labels for Dates of Change | Event labels for changes from baseline in social distancing parameter | Social Distance:Essential Businesses:Shelter In Place:Reopen | positional |
 | SocialDistancingChange    | Social Distancing Change (% Reduction from Normal) | Values of social distancing at ISOChangeDate values (% reduction in social contact compared to normal activity) | 0:0.4:0.5:0.3 | positional |
 | MarketSharePercent        | Anticipated Share (%) of Regional Hospitalized Patients | Anticipated share (%) of hospitalized COVID-19 patients in region that will be admitted to hospital of interest | 0.29 | positional |
 | Admission_Rate            | Percentage of Infected Patients Requiring Hospitalization | Percentage of Infected patients in the region who will be hospitalized | 0.075 | positional |
