@@ -8,14 +8,13 @@ dot.attr(rankdir='TD')
 #key='|<f1>Column: ScenarioIndex|<f2>Column: ScenarioUser|<f3>Column: ScenarioSource'
 key='|<f1>Key Columns: ScenarioIndex, ScenarioUser, ScenarioSource'
 
-
 dot.node('node0','<f0>Table: FIT_INPUT',shape='record')
 dot.node('node1','Macro: %EasyRun',shape='diamond')
-dot.node('node2','<f0>Table: INPUTS'+key+'|<f2>Unique Row: Key',shape='record')
-dot.node('node3','<f0>Table: SCENARIOS'+key+'|<f2>Unique Row: Key + Stage, Name',shape='record')
-dot.node('node4','<f0>Table: MODEL_FINAL'+key+'|<f2>Unique Row: Key + ModelType, Date',shape='record')
-dot.node('node5','<f0>Table: FIT_PARMS'+key+'|<f2>Unique Row: Key',shape='record')
-dot.node('node6','<f0>Table: FIT_PRED'+key+'|<f2>Unique Row: Key + ModelType, Type, Date',shape='record')
+dot.node('node2','<f0>Table: INPUTS'+key+'|<f2>Unique Row: Key Columns',shape='record')
+dot.node('node3','<f0>Table: SCENARIOS'+key+'|<f2>Unique Row: Key Columns + Stage, Name',shape='record')
+dot.node('node4','<f0>Table: MODEL_FINAL'+key+'|<f2>Unique Row: Key Columns + ModelType, Date',shape='record')
+dot.node('node5','<f0>Table: FIT_PARMS'+key+'|<f2>Unique Row: Key Columns',shape='record')
+dot.node('node6','<f0>Table: FIT_PRED'+key+'|<f2>Unique Row: Key Columns + ModelType, Type, Date',shape='record')
 
 dot.edge('node0:f0','node1')
 for i in range(2,7):

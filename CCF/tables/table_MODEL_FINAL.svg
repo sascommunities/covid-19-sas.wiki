@@ -48,7 +48,7 @@
 <polygon fill="none" stroke="black" points="8.5,-1264 8.5,-1284 59.5,-1284 59.5,-1264 8.5,-1264"/>
 <text text-anchor="start" x="30.5" y="-1269.8" font-family="Times,serif" font-size="14.00">4</text>
 <polygon fill="none" stroke="black" points="59.5,-1264 59.5,-1284 289.5,-1284 289.5,-1264 59.5,-1264"/>
-<text text-anchor="start" x="134.85" y="-1269.8" font-family="Times,serif" font-size="14.00">Scenarioname</text>
+<text text-anchor="start" x="133.3" y="-1269.8" font-family="Times,serif" font-size="14.00">ScenarioName</text>
 <polygon fill="none" stroke="black" points="289.5,-1264 289.5,-1284 663.5,-1284 663.5,-1264 289.5,-1264"/>
 <text text-anchor="start" x="416.63" y="-1269.8" font-family="Times,serif" font-size="14.00">Scenario Name Short</text>
 <polygon fill="none" stroke="black" points="663.5,-1264 663.5,-1284 723.5,-1284 723.5,-1264 663.5,-1264"/>
@@ -64,11 +64,11 @@
 <polygon fill="none" stroke="black" points="8.5,-1224 8.5,-1244 59.5,-1244 59.5,-1224 8.5,-1224"/>
 <text text-anchor="start" x="30.5" y="-1229.8" font-family="Times,serif" font-size="14.00">6</text>
 <polygon fill="none" stroke="black" points="59.5,-1224 59.5,-1244 289.5,-1244 289.5,-1224 59.5,-1224"/>
-<text text-anchor="start" x="134.07" y="-1229.8" font-family="Times,serif" font-size="14.00">ScenarioIndex</text>
+<text text-anchor="start" x="130.57" y="-1229.8" font-family="Times,serif" font-size="14.00">ScenarioSource</text>
 <polygon fill="none" stroke="black" points="289.5,-1224 289.5,-1244 663.5,-1244 663.5,-1224 289.5,-1224"/>
-<text text-anchor="start" x="422.85" y="-1229.8" font-family="Times,serif" font-size="14.00">Scenario ID: Order</text>
+<text text-anchor="start" x="373.66" y="-1229.8" font-family="Times,serif" font-size="14.00">Scenario ID: Source (BATCH or UI)</text>
 <polygon fill="none" stroke="black" points="663.5,-1224 663.5,-1244 723.5,-1244 723.5,-1224 663.5,-1224"/>
-<text text-anchor="start" x="669.01" y="-1229.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="666.3" y="-1229.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8.5,-1204 8.5,-1224 59.5,-1224 59.5,-1204 8.5,-1204"/>
 <text text-anchor="start" x="30.5" y="-1209.8" font-family="Times,serif" font-size="14.00">7</text>
 <polygon fill="none" stroke="black" points="59.5,-1204 59.5,-1224 289.5,-1224 289.5,-1204 59.5,-1204"/>
@@ -80,11 +80,11 @@
 <polygon fill="none" stroke="black" points="8.5,-1184 8.5,-1204 59.5,-1204 59.5,-1184 8.5,-1184"/>
 <text text-anchor="start" x="30.5" y="-1189.8" font-family="Times,serif" font-size="14.00">8</text>
 <polygon fill="none" stroke="black" points="59.5,-1184 59.5,-1204 289.5,-1204 289.5,-1184 59.5,-1184"/>
-<text text-anchor="start" x="130.57" y="-1189.8" font-family="Times,serif" font-size="14.00">ScenarioSource</text>
+<text text-anchor="start" x="134.07" y="-1189.8" font-family="Times,serif" font-size="14.00">ScenarioIndex</text>
 <polygon fill="none" stroke="black" points="289.5,-1184 289.5,-1204 663.5,-1204 663.5,-1184 289.5,-1184"/>
-<text text-anchor="start" x="373.66" y="-1189.8" font-family="Times,serif" font-size="14.00">Scenario ID: Source (BATCH or UI)</text>
+<text text-anchor="start" x="422.85" y="-1189.8" font-family="Times,serif" font-size="14.00">Scenario ID: Order</text>
 <polygon fill="none" stroke="black" points="663.5,-1184 663.5,-1204 723.5,-1204 723.5,-1184 663.5,-1184"/>
-<text text-anchor="start" x="666.3" y="-1189.8" font-family="Times,serif" font-size="14.00">Character</text>
+<text text-anchor="start" x="669.01" y="-1189.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-1164 8.5,-1184 59.5,-1184 59.5,-1164 8.5,-1164"/>
 <text text-anchor="start" x="30.5" y="-1169.8" font-family="Times,serif" font-size="14.00">9</text>
 <polygon fill="none" stroke="black" points="59.5,-1164 59.5,-1184 289.5,-1184 289.5,-1164 59.5,-1164"/>
