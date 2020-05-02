@@ -1,28 +1,26 @@
 // Data Structure
-strict digraph {
+digraph {
 	rankdir=TD
 	node0 [label="<f0>Table: FIT_INPUT" shape=record]
 	node1 [label="Macro: %EasyRun" shape=diamond]
-	node2 [label="<f0>Table: INPUTS|<f1>Key Columns: | ScenarioIndex | ScenarioUser | ScenarioSource|<f2>Unique Row: Key Columns" shape=record]
-	node3 [label="<f0>Table: SCENARIOS|<f1>Key Columns: | ScenarioIndex | ScenarioUser | ScenarioSource|<f2>Unique Row: Key Columns + Stage, Name" shape=record]
-	node4 [label="<f0>Table: MODEL_FINAL|<f1>Key Columns: | ScenarioIndex | ScenarioUser | ScenarioSource|<f2>Unique Row: Key Columns + ModelType, Date" shape=record]
-	node5 [label="<f0>Table: FIT_PARMS|<f1>Key Columns: | ScenarioIndex | ScenarioUser | ScenarioSource|<f2>Unique Row: Key Columns" shape=record]
-	node6 [label="<f0>Table: FIT_PRED|<f1>Key Columns: | ScenarioIndex | ScenarioUser | ScenarioSource|<f2>Unique Row: Key Columns + ModelType, Type, Date" shape=record]
-	node0 [label="<f0>Table: FIT_INPUT" shape=record]
-	node1 [label="Macro: %EasyRun" shape=diamond]
-	node2 [label="{<f0>Table: INPUTS | {{<f1>Key Columns: | {ScenarioIndex | ScenarioUser | ScenarioSource}} | {Unique Row: | Key Columns} | {Identifiers: | {ScenarioName | <f2>ScenarioNameUnique}}}}" shape=record]
-	node3 [label="{<f0>Table: SCENARIOS | {{<f1>Key Columns: | {ScenarioIndex | ScenarioUser | ScenarioSource}} | {Unique Row: | {Key Columns | Stage}} | {Identifiers: | {ScenarioName | <f2>ScenarioNameUnique}}}}" shape=record]
-	node4 [label="{<f0>Table: MODEL_FINAL | {{<f1>Key Columns: | {ScenarioIndex | ScenarioUser | ScenarioSource}} | {Unique Row: | {Key Columns | ModelType}} | {Identifiers: | {ScenarioName | <f2>ScenarioNameUnique}}}}" shape=record]
-	node5 [label="{<f0>Table: FIT_PARMS | {{<f1>Key Columns: | {ScenarioIndex | ScenarioUser | ScenarioSource}} | {Unique Row: | Key Columns} | {Identifiers: | {ScenarioName | <f2>ScenarioNameUnique}}}}" shape=record]
-	node6 [label="{<f0>Table: FIT_PRED | {{<f1>Key Columns: | {ScenarioIndex | ScenarioUser | ScenarioSource}} | {Unique Row: | {Key Columns | ModelType}} | {Identifiers: | {ScenarioName | <f2>ScenarioNameUnique}}}}" shape=record]
+	node2 [label="{<f0>Table: INPUTS | {{<k0>Key Columns: | {<k1>ScenarioIndex | <k2>ScenarioUser | <k3>ScenarioSource}} | {Unique Row: | Key Columns} | {<i0>Identifiers: | {<i1>ScenarioName | <i2>ScenarioNameUnique}}}}" shape=record]
+	node3 [label="{<f0>Table: SCENARIOS | {{<k0>Key Columns: | {<k1>ScenarioIndex | <k2>ScenarioUser | <k3>ScenarioSource}} | {Unique Row: | {Key Columns | Stage}} | {<i0>Identifiers: | {<i1>ScenarioName | <i2>ScenarioNameUnique}}}}" shape=record]
+	node4 [label="{<f0>Table: MODEL_FINAL | {{<k0>Key Columns: | {<k1>ScenarioIndex | <k2>ScenarioUser | <k3>ScenarioSource}} | {Unique Row: | {Key Columns | ModelType}} | {<i0>Identifiers: | {<i1>ScenarioName | <i2>ScenarioNameUnique}}}}" shape=record]
+	node5 [label="{<f0>Table: FIT_PARMS | {{<k0>Key Columns: | {<k1>ScenarioIndex | <k2>ScenarioUser | <k3>ScenarioSource}} | {Unique Row: | Key Columns} | {<i0>Identifiers: | {<i1>ScenarioName | <i2>ScenarioNameUnique}}}}" shape=record]
+	node6 [label="{<f0>Table: FIT_PRED | {{<k0>Key Columns: | {<k1>ScenarioIndex | <k2>ScenarioUser | <k3>ScenarioSource}} | {Unique Row: | {Key Columns | ModelType}} | {<i0>Identifiers: | {<i1>ScenarioName | <i2>ScenarioNameUnique}}}}" shape=record]
 	node0:f0 -> node1
 	node1 -> node2:f0
-	node2:f1 -> node3:f1 [dir=none]
+	node2:k0 -> node3:k0 [dir=none]
 	node1 -> node3:f0
-	node3:f1 -> node4:f1 [dir=none]
+	node3:k0 -> node4:k0 [dir=none]
 	node1 -> node4:f0
-	node4:f1 -> node5:f1 [dir=none]
+	node4:k0 -> node5:k0 [dir=none]
 	node1 -> node5:f0
-	node5:f1 -> node6:f1 [dir=none]
+	node5:k0 -> node6:k0 [dir=none]
 	node1 -> node6:f0
+	node8 [label="{{<k0>Key Columns: | {<k1>ScenarioIndex | <k2>ScenarioUser | <k3>ScenarioSource}} | {<i0>Identifiers: | {<i1>ScenarioName | <i2>ScenarioNameUnique}}}" shape=Mrecord]
+	node8:k1 -> node8:i2
+	node8:k2 -> node8:i2
+	node8:k3 -> node8:i2
+	node8:i1 -> node8:i2
 }
