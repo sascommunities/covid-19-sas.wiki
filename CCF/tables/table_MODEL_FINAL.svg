@@ -384,177 +384,177 @@
 <polygon fill="none" stroke="black" points="8.5,-424 8.5,-444 59.5,-444 59.5,-424 8.5,-424"/>
 <text text-anchor="start" x="27" y="-429.8" font-family="Times,serif" font-size="14.00">46</text>
 <polygon fill="none" stroke="black" points="59.5,-424 59.5,-444 289.5,-444 289.5,-424 59.5,-424"/>
-<text text-anchor="start" x="70.31" y="-429.8" font-family="Times,serif" font-size="14.00">EventY_HOSPITAL_OCCUPANCY</text>
+<text text-anchor="start" x="66.81" y="-429.8" font-family="Times,serif" font-size="14.00">LOWER_HOSPITAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-424 289.5,-444 663.5,-444 663.5,-424 289.5,-424"/>
-<text text-anchor="start" x="292.26" y="-429.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with HOSPITAL_OCCUPANCY</text>
+<text text-anchor="start" x="388.42" y="-429.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census</text>
 <polygon fill="none" stroke="black" points="663.5,-424 663.5,-444 723.5,-444 723.5,-424 663.5,-424"/>
 <text text-anchor="start" x="669.01" y="-429.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-404 8.5,-424 59.5,-424 59.5,-404 8.5,-404"/>
 <text text-anchor="start" x="27" y="-409.8" font-family="Times,serif" font-size="14.00">47</text>
 <polygon fill="none" stroke="black" points="59.5,-404 59.5,-424 289.5,-424 289.5,-404 59.5,-404"/>
-<text text-anchor="start" x="91.53" y="-409.8" font-family="Times,serif" font-size="14.00">EventY_ICU_OCCUPANCY</text>
+<text text-anchor="start" x="88.03" y="-409.8" font-family="Times,serif" font-size="14.00">LOWER_ICU_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-404 289.5,-424 663.5,-424 663.5,-404 289.5,-404"/>
-<text text-anchor="start" x="313.49" y="-409.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with ICU_OCCUPANCY</text>
+<text text-anchor="start" x="370.54" y="-409.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; ICU</text>
 <polygon fill="none" stroke="black" points="663.5,-404 663.5,-424 723.5,-424 723.5,-404 663.5,-404"/>
 <text text-anchor="start" x="669.01" y="-409.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-384 8.5,-404 59.5,-404 59.5,-384 8.5,-384"/>
 <text text-anchor="start" x="27" y="-389.8" font-family="Times,serif" font-size="14.00">48</text>
 <polygon fill="none" stroke="black" points="59.5,-384 59.5,-404 289.5,-404 289.5,-384 59.5,-384"/>
-<text text-anchor="start" x="84.92" y="-389.8" font-family="Times,serif" font-size="14.00">EventY_VENT_OCCUPANCY</text>
+<text text-anchor="start" x="81.42" y="-389.8" font-family="Times,serif" font-size="14.00">LOWER_VENT_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-384 289.5,-404 663.5,-404 663.5,-384 289.5,-384"/>
-<text text-anchor="start" x="307" y="-389.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with VENT_OCCUPANCY</text>
+<text text-anchor="start" x="355.11" y="-389.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; Ventilator</text>
 <polygon fill="none" stroke="black" points="663.5,-384 663.5,-404 723.5,-404 723.5,-384 663.5,-384"/>
 <text text-anchor="start" x="669.01" y="-389.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-364 8.5,-384 59.5,-384 59.5,-364 8.5,-364"/>
 <text text-anchor="start" x="27" y="-369.8" font-family="Times,serif" font-size="14.00">49</text>
 <polygon fill="none" stroke="black" points="59.5,-364 59.5,-384 289.5,-384 289.5,-364 59.5,-364"/>
-<text text-anchor="start" x="83.36" y="-369.8" font-family="Times,serif" font-size="14.00">EventY_ECMO_OCCUPANCY</text>
+<text text-anchor="start" x="79.86" y="-369.8" font-family="Times,serif" font-size="14.00">LOWER_ECMO_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-364 289.5,-384 663.5,-384 663.5,-364 289.5,-364"/>
-<text text-anchor="start" x="305.32" y="-369.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with ECMO_OCCUPANCY</text>
+<text text-anchor="start" x="362.37" y="-369.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; ECMO</text>
 <polygon fill="none" stroke="black" points="663.5,-364 663.5,-384 723.5,-384 723.5,-364 663.5,-364"/>
 <text text-anchor="start" x="669.01" y="-369.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-344 8.5,-364 59.5,-364 59.5,-344 8.5,-344"/>
 <text text-anchor="start" x="27" y="-349.8" font-family="Times,serif" font-size="14.00">50</text>
 <polygon fill="none" stroke="black" points="59.5,-344 59.5,-364 289.5,-364 289.5,-344 59.5,-344"/>
-<text text-anchor="start" x="86.87" y="-349.8" font-family="Times,serif" font-size="14.00">EventY_DIAL_OCCUPANCY</text>
+<text text-anchor="start" x="83.37" y="-349.8" font-family="Times,serif" font-size="14.00">LOWER_DIAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-344 289.5,-364 663.5,-364 663.5,-344 289.5,-344"/>
-<text text-anchor="start" x="308.82" y="-349.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with DIAL_OCCUPANCY</text>
+<text text-anchor="start" x="359.65" y="-349.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; Dialysis</text>
 <polygon fill="none" stroke="black" points="663.5,-344 663.5,-364 723.5,-364 723.5,-344 663.5,-344"/>
 <text text-anchor="start" x="669.01" y="-349.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-324 8.5,-344 59.5,-344 59.5,-324 8.5,-324"/>
 <text text-anchor="start" x="27" y="-329.8" font-family="Times,serif" font-size="14.00">51</text>
 <polygon fill="none" stroke="black" points="59.5,-324 59.5,-344 289.5,-344 289.5,-324 59.5,-324"/>
-<text text-anchor="start" x="66.81" y="-329.8" font-family="Times,serif" font-size="14.00">LOWER_HOSPITAL_OCCUPANCY</text>
+<text text-anchor="start" x="69.9" y="-329.8" font-family="Times,serif" font-size="14.00">UPPER_HOSPITAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-324 289.5,-344 663.5,-344 663.5,-324 289.5,-324"/>
-<text text-anchor="start" x="388.42" y="-329.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census</text>
+<text text-anchor="start" x="389.2" y="-329.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census</text>
 <polygon fill="none" stroke="black" points="663.5,-324 663.5,-344 723.5,-344 723.5,-324 663.5,-324"/>
 <text text-anchor="start" x="669.01" y="-329.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-304 8.5,-324 59.5,-324 59.5,-304 8.5,-304"/>
 <text text-anchor="start" x="27" y="-309.8" font-family="Times,serif" font-size="14.00">52</text>
 <polygon fill="none" stroke="black" points="59.5,-304 59.5,-324 289.5,-324 289.5,-304 59.5,-304"/>
-<text text-anchor="start" x="88.03" y="-309.8" font-family="Times,serif" font-size="14.00">LOWER_ICU_OCCUPANCY</text>
+<text text-anchor="start" x="91.13" y="-309.8" font-family="Times,serif" font-size="14.00">UPPER_ICU_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-304 289.5,-324 663.5,-324 663.5,-304 289.5,-304"/>
-<text text-anchor="start" x="370.54" y="-309.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; ICU</text>
+<text text-anchor="start" x="371.31" y="-309.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; ICU</text>
 <polygon fill="none" stroke="black" points="663.5,-304 663.5,-324 723.5,-324 723.5,-304 663.5,-304"/>
 <text text-anchor="start" x="669.01" y="-309.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-284 8.5,-304 59.5,-304 59.5,-284 8.5,-284"/>
 <text text-anchor="start" x="27" y="-289.8" font-family="Times,serif" font-size="14.00">53</text>
 <polygon fill="none" stroke="black" points="59.5,-284 59.5,-304 289.5,-304 289.5,-284 59.5,-284"/>
-<text text-anchor="start" x="81.42" y="-289.8" font-family="Times,serif" font-size="14.00">LOWER_VENT_OCCUPANCY</text>
+<text text-anchor="start" x="84.52" y="-289.8" font-family="Times,serif" font-size="14.00">UPPER_VENT_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-284 289.5,-304 663.5,-304 663.5,-284 289.5,-284"/>
-<text text-anchor="start" x="355.11" y="-289.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; Ventilator</text>
+<text text-anchor="start" x="355.89" y="-289.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; Ventilator</text>
 <polygon fill="none" stroke="black" points="663.5,-284 663.5,-304 723.5,-304 723.5,-284 663.5,-284"/>
 <text text-anchor="start" x="669.01" y="-289.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-264 8.5,-284 59.5,-284 59.5,-264 8.5,-264"/>
 <text text-anchor="start" x="27" y="-269.8" font-family="Times,serif" font-size="14.00">54</text>
 <polygon fill="none" stroke="black" points="59.5,-264 59.5,-284 289.5,-284 289.5,-264 59.5,-264"/>
-<text text-anchor="start" x="79.86" y="-269.8" font-family="Times,serif" font-size="14.00">LOWER_ECMO_OCCUPANCY</text>
+<text text-anchor="start" x="82.96" y="-269.8" font-family="Times,serif" font-size="14.00">UPPER_ECMO_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-264 289.5,-284 663.5,-284 663.5,-264 289.5,-264"/>
-<text text-anchor="start" x="362.37" y="-269.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; ECMO</text>
+<text text-anchor="start" x="363.14" y="-269.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; ECMO</text>
 <polygon fill="none" stroke="black" points="663.5,-264 663.5,-284 723.5,-284 723.5,-264 663.5,-264"/>
 <text text-anchor="start" x="669.01" y="-269.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-244 8.5,-264 59.5,-264 59.5,-244 8.5,-244"/>
 <text text-anchor="start" x="27" y="-249.8" font-family="Times,serif" font-size="14.00">55</text>
 <polygon fill="none" stroke="black" points="59.5,-244 59.5,-264 289.5,-264 289.5,-244 59.5,-244"/>
-<text text-anchor="start" x="83.37" y="-249.8" font-family="Times,serif" font-size="14.00">LOWER_DIAL_OCCUPANCY</text>
+<text text-anchor="start" x="86.46" y="-249.8" font-family="Times,serif" font-size="14.00">UPPER_DIAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-244 289.5,-264 663.5,-264 663.5,-244 289.5,-244"/>
-<text text-anchor="start" x="359.65" y="-249.8" font-family="Times,serif" font-size="14.00">Lower Bound: Hospital Census &#45; Dialysis</text>
+<text text-anchor="start" x="360.42" y="-249.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; Dialysis</text>
 <polygon fill="none" stroke="black" points="663.5,-244 663.5,-264 723.5,-264 723.5,-244 663.5,-244"/>
 <text text-anchor="start" x="669.01" y="-249.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-224 8.5,-244 59.5,-244 59.5,-224 8.5,-224"/>
 <text text-anchor="start" x="27" y="-229.8" font-family="Times,serif" font-size="14.00">56</text>
 <polygon fill="none" stroke="black" points="59.5,-224 59.5,-244 289.5,-244 289.5,-224 59.5,-224"/>
-<text text-anchor="start" x="69.9" y="-229.8" font-family="Times,serif" font-size="14.00">UPPER_HOSPITAL_OCCUPANCY</text>
+<text text-anchor="start" x="73.41" y="-229.8" font-family="Times,serif" font-size="14.00">PEAK_HOSPITAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-224 289.5,-244 663.5,-244 663.5,-224 289.5,-224"/>
-<text text-anchor="start" x="389.2" y="-229.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census</text>
+<text text-anchor="start" x="395.81" y="-229.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census</text>
 <polygon fill="none" stroke="black" points="663.5,-224 663.5,-244 723.5,-244 723.5,-224 663.5,-224"/>
 <text text-anchor="start" x="669.01" y="-229.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-204 8.5,-224 59.5,-224 59.5,-204 8.5,-204"/>
 <text text-anchor="start" x="27" y="-209.8" font-family="Times,serif" font-size="14.00">57</text>
 <polygon fill="none" stroke="black" points="59.5,-204 59.5,-224 289.5,-224 289.5,-204 59.5,-204"/>
-<text text-anchor="start" x="91.13" y="-209.8" font-family="Times,serif" font-size="14.00">UPPER_ICU_OCCUPANCY</text>
+<text text-anchor="start" x="94.63" y="-209.8" font-family="Times,serif" font-size="14.00">PEAK_ICU_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-204 289.5,-224 663.5,-224 663.5,-204 289.5,-204"/>
-<text text-anchor="start" x="371.31" y="-209.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; ICU</text>
+<text text-anchor="start" x="377.92" y="-209.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; ICU</text>
 <polygon fill="none" stroke="black" points="663.5,-204 663.5,-224 723.5,-224 723.5,-204 663.5,-204"/>
 <text text-anchor="start" x="669.01" y="-209.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-184 8.5,-204 59.5,-204 59.5,-184 8.5,-184"/>
 <text text-anchor="start" x="27" y="-189.8" font-family="Times,serif" font-size="14.00">58</text>
 <polygon fill="none" stroke="black" points="59.5,-184 59.5,-204 289.5,-204 289.5,-184 59.5,-184"/>
-<text text-anchor="start" x="84.52" y="-189.8" font-family="Times,serif" font-size="14.00">UPPER_VENT_OCCUPANCY</text>
+<text text-anchor="start" x="88.03" y="-189.8" font-family="Times,serif" font-size="14.00">PEAK_VENT_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-184 289.5,-204 663.5,-204 663.5,-184 289.5,-184"/>
-<text text-anchor="start" x="355.89" y="-189.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; Ventilator</text>
+<text text-anchor="start" x="362.5" y="-189.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; Ventilator</text>
 <polygon fill="none" stroke="black" points="663.5,-184 663.5,-204 723.5,-204 723.5,-184 663.5,-184"/>
 <text text-anchor="start" x="669.01" y="-189.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-164 8.5,-184 59.5,-184 59.5,-164 8.5,-164"/>
 <text text-anchor="start" x="27" y="-169.8" font-family="Times,serif" font-size="14.00">59</text>
 <polygon fill="none" stroke="black" points="59.5,-164 59.5,-184 289.5,-184 289.5,-164 59.5,-164"/>
-<text text-anchor="start" x="82.96" y="-169.8" font-family="Times,serif" font-size="14.00">UPPER_ECMO_OCCUPANCY</text>
+<text text-anchor="start" x="86.46" y="-169.8" font-family="Times,serif" font-size="14.00">PEAK_ECMO_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-164 289.5,-184 663.5,-184 663.5,-164 289.5,-164"/>
-<text text-anchor="start" x="363.14" y="-169.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; ECMO</text>
+<text text-anchor="start" x="369.75" y="-169.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; ECMO</text>
 <polygon fill="none" stroke="black" points="663.5,-164 663.5,-184 723.5,-184 723.5,-164 663.5,-164"/>
 <text text-anchor="start" x="669.01" y="-169.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-144 8.5,-164 59.5,-164 59.5,-144 8.5,-144"/>
 <text text-anchor="start" x="27" y="-149.8" font-family="Times,serif" font-size="14.00">60</text>
 <polygon fill="none" stroke="black" points="59.5,-144 59.5,-164 289.5,-164 289.5,-144 59.5,-144"/>
-<text text-anchor="start" x="86.46" y="-149.8" font-family="Times,serif" font-size="14.00">UPPER_DIAL_OCCUPANCY</text>
+<text text-anchor="start" x="89.97" y="-149.8" font-family="Times,serif" font-size="14.00">PEAK_DIAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-144 289.5,-164 663.5,-164 663.5,-144 289.5,-144"/>
-<text text-anchor="start" x="360.42" y="-149.8" font-family="Times,serif" font-size="14.00">Upper Bound: Hospital Census &#45; Dialysis</text>
+<text text-anchor="start" x="367.03" y="-149.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; Dialysis</text>
 <polygon fill="none" stroke="black" points="663.5,-144 663.5,-164 723.5,-164 723.5,-144 663.5,-144"/>
 <text text-anchor="start" x="669.01" y="-149.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-124 8.5,-144 59.5,-144 59.5,-124 8.5,-124"/>
 <text text-anchor="start" x="27" y="-129.8" font-family="Times,serif" font-size="14.00">61</text>
 <polygon fill="none" stroke="black" points="59.5,-124 59.5,-144 289.5,-144 289.5,-124 59.5,-124"/>
-<text text-anchor="start" x="73.41" y="-129.8" font-family="Times,serif" font-size="14.00">PEAK_HOSPITAL_OCCUPANCY</text>
+<text text-anchor="start" x="141.83" y="-129.8" font-family="Times,serif" font-size="14.00">PEAK_I_N</text>
 <polygon fill="none" stroke="black" points="289.5,-124 289.5,-144 663.5,-144 663.5,-124 289.5,-124"/>
-<text text-anchor="start" x="395.81" y="-129.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census</text>
+<text text-anchor="start" x="363.36" y="-129.8" font-family="Times,serif" font-size="14.00">Peak Starts: Current Infected Population</text>
 <polygon fill="none" stroke="black" points="663.5,-124 663.5,-144 723.5,-144 723.5,-124 663.5,-124"/>
 <text text-anchor="start" x="669.01" y="-129.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-104 8.5,-124 59.5,-124 59.5,-104 8.5,-104"/>
 <text text-anchor="start" x="27" y="-109.8" font-family="Times,serif" font-size="14.00">62</text>
 <polygon fill="none" stroke="black" points="59.5,-104 59.5,-124 289.5,-124 289.5,-104 59.5,-104"/>
-<text text-anchor="start" x="94.63" y="-109.8" font-family="Times,serif" font-size="14.00">PEAK_ICU_OCCUPANCY</text>
+<text text-anchor="start" x="120.35" y="-109.8" font-family="Times,serif" font-size="14.00">PEAK_FATALITY</text>
 <polygon fill="none" stroke="black" points="289.5,-104 289.5,-124 663.5,-124 663.5,-104 289.5,-104"/>
-<text text-anchor="start" x="377.92" y="-109.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; ICU</text>
+<text text-anchor="start" x="374.62" y="-109.8" font-family="Times,serif" font-size="14.00">Peak Starts: New Hospital Mortality</text>
 <polygon fill="none" stroke="black" points="663.5,-104 663.5,-124 723.5,-124 723.5,-104 663.5,-104"/>
 <text text-anchor="start" x="669.01" y="-109.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-84 8.5,-104 59.5,-104 59.5,-84 8.5,-84"/>
 <text text-anchor="start" x="27" y="-89.8" font-family="Times,serif" font-size="14.00">63</text>
 <polygon fill="none" stroke="black" points="59.5,-84 59.5,-104 289.5,-104 289.5,-84 59.5,-84"/>
-<text text-anchor="start" x="88.03" y="-89.8" font-family="Times,serif" font-size="14.00">PEAK_VENT_OCCUPANCY</text>
+<text text-anchor="start" x="70.31" y="-89.8" font-family="Times,serif" font-size="14.00">EventY_HOSPITAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-84 289.5,-104 663.5,-104 663.5,-84 289.5,-84"/>
-<text text-anchor="start" x="362.5" y="-89.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; Ventilator</text>
+<text text-anchor="start" x="292.26" y="-89.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with HOSPITAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="663.5,-84 663.5,-104 723.5,-104 723.5,-84 663.5,-84"/>
 <text text-anchor="start" x="669.01" y="-89.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-64 8.5,-84 59.5,-84 59.5,-64 8.5,-64"/>
 <text text-anchor="start" x="27" y="-69.8" font-family="Times,serif" font-size="14.00">64</text>
 <polygon fill="none" stroke="black" points="59.5,-64 59.5,-84 289.5,-84 289.5,-64 59.5,-64"/>
-<text text-anchor="start" x="86.46" y="-69.8" font-family="Times,serif" font-size="14.00">PEAK_ECMO_OCCUPANCY</text>
+<text text-anchor="start" x="91.53" y="-69.8" font-family="Times,serif" font-size="14.00">EventY_ICU_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-64 289.5,-84 663.5,-84 663.5,-64 289.5,-64"/>
-<text text-anchor="start" x="369.75" y="-69.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; ECMO</text>
+<text text-anchor="start" x="313.49" y="-69.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with ICU_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="663.5,-64 663.5,-84 723.5,-84 723.5,-64 663.5,-64"/>
 <text text-anchor="start" x="669.01" y="-69.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-44 8.5,-64 59.5,-64 59.5,-44 8.5,-44"/>
 <text text-anchor="start" x="27" y="-49.8" font-family="Times,serif" font-size="14.00">65</text>
 <polygon fill="none" stroke="black" points="59.5,-44 59.5,-64 289.5,-64 289.5,-44 59.5,-44"/>
-<text text-anchor="start" x="89.97" y="-49.8" font-family="Times,serif" font-size="14.00">PEAK_DIAL_OCCUPANCY</text>
+<text text-anchor="start" x="86.87" y="-49.8" font-family="Times,serif" font-size="14.00">EventY_DIAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-44 289.5,-64 663.5,-64 663.5,-44 289.5,-44"/>
-<text text-anchor="start" x="367.03" y="-49.8" font-family="Times,serif" font-size="14.00">Peak Starts: Hospital Census &#45; Dialysis</text>
+<text text-anchor="start" x="308.82" y="-49.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with DIAL_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="663.5,-44 663.5,-64 723.5,-64 723.5,-44 663.5,-44"/>
 <text text-anchor="start" x="669.01" y="-49.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-24 8.5,-44 59.5,-44 59.5,-24 8.5,-24"/>
 <text text-anchor="start" x="27" y="-29.8" font-family="Times,serif" font-size="14.00">66</text>
 <polygon fill="none" stroke="black" points="59.5,-24 59.5,-44 289.5,-44 289.5,-24 59.5,-24"/>
-<text text-anchor="start" x="141.83" y="-29.8" font-family="Times,serif" font-size="14.00">PEAK_I_N</text>
+<text text-anchor="start" x="83.36" y="-29.8" font-family="Times,serif" font-size="14.00">EventY_ECMO_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-24 289.5,-44 663.5,-44 663.5,-24 289.5,-24"/>
-<text text-anchor="start" x="363.36" y="-29.8" font-family="Times,serif" font-size="14.00">Peak Starts: Current Infected Population</text>
+<text text-anchor="start" x="305.32" y="-29.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with ECMO_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="663.5,-24 663.5,-44 723.5,-44 723.5,-24 663.5,-24"/>
 <text text-anchor="start" x="669.01" y="-29.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8.5,-4 8.5,-24 59.5,-24 59.5,-4 8.5,-4"/>
 <text text-anchor="start" x="27" y="-9.8" font-family="Times,serif" font-size="14.00">67</text>
 <polygon fill="none" stroke="black" points="59.5,-4 59.5,-24 289.5,-24 289.5,-4 59.5,-4"/>
-<text text-anchor="start" x="120.35" y="-9.8" font-family="Times,serif" font-size="14.00">PEAK_FATALITY</text>
+<text text-anchor="start" x="84.92" y="-9.8" font-family="Times,serif" font-size="14.00">EventY_VENT_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="289.5,-4 289.5,-24 663.5,-24 663.5,-4 289.5,-4"/>
-<text text-anchor="start" x="374.62" y="-9.8" font-family="Times,serif" font-size="14.00">Peak Starts: New Hospital Mortality</text>
+<text text-anchor="start" x="307" y="-9.8" font-family="Times,serif" font-size="14.00">Y for plotting ISOChangeEvent with VENT_OCCUPANCY</text>
 <polygon fill="none" stroke="black" points="663.5,-4 663.5,-24 723.5,-24 723.5,-4 663.5,-4"/>
 <text text-anchor="start" x="669.01" y="-9.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 </g>
