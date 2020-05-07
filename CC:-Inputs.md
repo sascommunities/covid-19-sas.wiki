@@ -1,10 +1,16 @@
 # Input Definitions & Notes
 
 **INPUT:**
-- The description of the input parameters for the `%EasyRun` Macro follow the macro definition in `COVID_19.sas` and are detailed in the table below.
+
+The description of the input parameters for the `%EasyRun` Macro follow the macro definition in `COVID_19.sas` and are detailed in the table below.
 - All percentage inputs should be entered as decimal values between 0 and 1.
-- Additional Notes:
-    - The Sigma input parameter only applies to the SEIR models and represents the amount of time units (days) during which the average patients is in the Exposed compartment before moving to the Infected compartment. Theoretically acceptable values range from 0 to infinity, non-inclusive. An arbitrarily small value close to 0, like 0.00001 on this time scale, means that patients moving from Susceptible to Exposed would then instantaneously move to Infected, effectively removing the Exposed compartment and changing the SEIR model to a SIR model. An arbitrarily large value close to infinity, like 10,000 on this time scale, means that patients spend such a long time in the Exposed compartment relative to the Infected compartment that the Infected curve also spreads out over a very long time with a very small peak, effectively neutralizing the pandemic.
+- The Sigma input parameter only applies to the SEIR models and represents the amount of time units (days) during which the average patients is in the Exposed compartment before moving to the Infected compartment. Theoretically acceptable values range from 0 to infinity, non-inclusive. An arbitrarily small value close to 0, like 0.00001 on this time scale, means that patients moving from Susceptible to Exposed would then instantaneously move to Infected, effectively removing the Exposed compartment and changing the SEIR model to a SIR model. An arbitrarily large value close to infinity, like 10,000 on this time scale, means that patients spend such a long time in the Exposed compartment relative to the Infected compartment that the Infected curve also spreads out over a very long time with a very small peak, effectively neutralizing the pandemic.
+- Length of Stay (LOS) inputs have two entry formats:
+    - To assign all patients an average length of stay, the input can be an integer number of days
+    - To assign patients a length of stay randomly from a table distribution, the input can be a delimitted (:) array of rates for the number of days 1, 2, ...
+    - examples:
+        - average length of stay of 7 can be input as 7 or 0:0:0:0:0:0:1
+        - to indicate half of patients stay 4 days and half stay 8 days use 0:0:0:.5:0:0:0:.5
 
 | Input Parameter | Label | Description | Example Input | Type of Parameter |
 | --- | --- | --- | --- | --- |
@@ -33,8 +39,8 @@
 | BETA_DECAY                | Daily Reduction (%) of Beta | Factor (%) used for daily reduction of Beta | 0.0 | keyword |
 | ECMO_RATE                 | Percentage of Hospitalized Patients Requiring ECMO | Default percent of total admissions that need ECMO | 0.03 | keyword |
 | DIAL_RATE                 | Percentage of Hospitalized Patients Requiring Dialysis | Default percent of admissions that need Dialysis | 0.05 | keyword |
-| HOSP_LOS                  | Average Hospital Length of Stay | Average Hospital Length of Stay | 7 | keyword |
-| ICU_LOS                   | Average ICU Length of Stay | Average ICU Length of Stay | 9 | keyword |
-| VENT_LOS                  | Average Ventilator Length of Stay | Average Vent Length of Stay | 10 | keyword |
-| ECMO_LOS                  | Average ECMO Length of Stay | Average ECMO Length of Stay | 6 | keyword |
-| DIAL_LOS                  | Average Dialysis Length of Stay | Average DIAL Length of Stay | 11 | keyword |
+| HOSP_LOS                  | Hospital Length of Stay | Average Hospital Length of Stay | 7 OR 0:0:0:0:0:0:1 | keyword |
+| ICU_LOS                   | ICU Length of Stay | Average ICU Length of Stay | 9 OR 0:0:0:0:0:0:0:0:1 | keyword |
+| VENT_LOS                  | Ventilator Length of Stay | Average Vent Length of Stay | 10 OR 0:0:0:0:0:0:0:0:0:1 | keyword |
+| ECMO_LOS                  | ECMO Length of Stay | Average ECMO Length of Stay | 6 OR 0:0:0:0:0:1 | keyword |
+| DIAL_LOS                  | Dialysis Length of Stay | Average DIAL Length of Stay | 11 OR 0:0:0:0:0:0:0:0:0:0:1 | keyword |

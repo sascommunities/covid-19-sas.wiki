@@ -226,41 +226,41 @@
 <polygon fill="none" stroke="black" points="59,-184 59,-204 203,-204 203,-184 59,-184"/>
 <text text-anchor="start" x="96.38" y="-189.8" font-family="Times,serif" font-size="14.00">HOSP_LOS</text>
 <polygon fill="none" stroke="black" points="203,-184 203,-204 554,-204 554,-184 203,-184"/>
-<text text-anchor="start" x="286.48" y="-189.8" font-family="Times,serif" font-size="14.00">Average Hospital Length of Stay</text>
+<text text-anchor="start" x="311.43" y="-189.8" font-family="Times,serif" font-size="14.00">Hospital Length of Stay</text>
 <polygon fill="none" stroke="black" points="554,-184 554,-204 614,-204 614,-184 554,-184"/>
-<text text-anchor="start" x="559.51" y="-189.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="556.8" y="-189.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-164 8,-184 59,-184 59,-164 8,-164"/>
 <text text-anchor="start" x="26.5" y="-169.8" font-family="Times,serif" font-size="14.00">27</text>
 <polygon fill="none" stroke="black" points="59,-164 59,-184 203,-184 203,-164 59,-164"/>
 <text text-anchor="start" x="102.22" y="-169.8" font-family="Times,serif" font-size="14.00">ICU_LOS</text>
 <polygon fill="none" stroke="black" points="203,-164 203,-184 554,-184 554,-164 203,-164"/>
-<text text-anchor="start" x="298.15" y="-169.8" font-family="Times,serif" font-size="14.00">Average ICU Length of Stay</text>
+<text text-anchor="start" x="323.09" y="-169.8" font-family="Times,serif" font-size="14.00">ICU Length of Stay</text>
 <polygon fill="none" stroke="black" points="554,-164 554,-184 614,-184 614,-164 554,-164"/>
-<text text-anchor="start" x="559.51" y="-169.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="556.8" y="-169.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-144 8,-164 59,-164 59,-144 8,-144"/>
 <text text-anchor="start" x="26.5" y="-149.8" font-family="Times,serif" font-size="14.00">28</text>
 <polygon fill="none" stroke="black" points="59,-144 59,-164 203,-164 203,-144 59,-144"/>
 <text text-anchor="start" x="95.61" y="-149.8" font-family="Times,serif" font-size="14.00">VENT_LOS</text>
 <polygon fill="none" stroke="black" points="203,-144 203,-164 554,-164 554,-144 203,-144"/>
-<text text-anchor="start" x="282.73" y="-149.8" font-family="Times,serif" font-size="14.00">Average Ventilator Length of Stay</text>
+<text text-anchor="start" x="307.54" y="-149.8" font-family="Times,serif" font-size="14.00">Ventilator Length of Stay</text>
 <polygon fill="none" stroke="black" points="554,-144 554,-164 614,-164 614,-144 554,-144"/>
-<text text-anchor="start" x="559.51" y="-149.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="556.8" y="-149.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-124 8,-144 59,-144 59,-124 8,-124"/>
 <text text-anchor="start" x="26.5" y="-129.8" font-family="Times,serif" font-size="14.00">29</text>
 <polygon fill="none" stroke="black" points="59,-124 59,-144 203,-144 203,-124 59,-124"/>
 <text text-anchor="start" x="94.05" y="-129.8" font-family="Times,serif" font-size="14.00">ECMO_LOS</text>
 <polygon fill="none" stroke="black" points="203,-124 203,-144 554,-144 554,-124 203,-124"/>
-<text text-anchor="start" x="289.98" y="-129.8" font-family="Times,serif" font-size="14.00">Average ECMO Length of Stay</text>
+<text text-anchor="start" x="314.92" y="-129.8" font-family="Times,serif" font-size="14.00">ECMO Length of Stay</text>
 <polygon fill="none" stroke="black" points="554,-124 554,-144 614,-144 614,-124 554,-124"/>
-<text text-anchor="start" x="559.51" y="-129.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="556.8" y="-129.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-104 8,-124 59,-124 59,-104 8,-104"/>
 <text text-anchor="start" x="26.5" y="-109.8" font-family="Times,serif" font-size="14.00">30</text>
 <polygon fill="none" stroke="black" points="59,-104 59,-124 203,-124 203,-104 59,-104"/>
 <text text-anchor="start" x="97.56" y="-109.8" font-family="Times,serif" font-size="14.00">DIAL_LOS</text>
 <polygon fill="none" stroke="black" points="203,-104 203,-124 554,-124 554,-104 203,-104"/>
-<text text-anchor="start" x="287.26" y="-109.8" font-family="Times,serif" font-size="14.00">Average Dialysis Length of Stay</text>
+<text text-anchor="start" x="312.2" y="-109.8" font-family="Times,serif" font-size="14.00">Dialysis Length of Stay</text>
 <polygon fill="none" stroke="black" points="554,-104 554,-124 614,-124 614,-104 554,-104"/>
-<text text-anchor="start" x="559.51" y="-109.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="556.8" y="-109.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-84 8,-104 59,-104 59,-84 8,-84"/>
 <text text-anchor="start" x="26.5" y="-89.8" font-family="Times,serif" font-size="14.00">31</text>
 <polygon fill="none" stroke="black" points="59,-84 59,-104 203,-104 203,-84 59,-84"/>
