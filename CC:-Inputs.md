@@ -24,6 +24,7 @@ The description of the input parameters for the `%EasyRun` Macro follow the macr
 | SocialDistancing          | Initial Social Distancing (% Reduction from Normal) | Baseline Social distancing (% reduction in social contact compared to normal activity) | 0 | positional |
 | ISOChangeDate             | Dates of Change in Social Distancing | Dates of changes from baseline in social distancing parameter | '31MAR2020'd:'06APR2020'd:'20APR2020'd:'01MAY2020'd | positional |
 | ISOChangeEvent            | Event labels for Dates of Change | Event labels for changes from baseline in social distancing parameter | Social Distance:Essential Businesses:Shelter In Place:Reopen | positional |
+| ISOChangeWindow           | Number of Days to rollout Social Distancing Change | Number of Days to rollout Social Distancing Change Starting on ISOChangeDate value | 1:1:1:1 | positional |
 | SocialDistancingChange    | Social Distancing Change (% Reduction from Normal) | Values of social distancing at ISOChangeDate values (% reduction in social contact compared to normal activity) | 0:0.4:0.5:0.3 | positional |
 | MarketSharePercent        | Anticipated Share (%) of Regional Hospitalized Patients | Anticipated share (%) of hospitalized COVID-19 patients in region that will be admitted to hospital of interest | 0.29 | positional |
 | Admission_Rate            | Percentage of Infected Patients Requiring Hospitalization | Percentage of Infected patients in the region who will be hospitalized | 0.075 | positional |
@@ -36,7 +37,6 @@ The description of the input parameters for the `%EasyRun` Macro follow the macr
 | E                         | Number of Exposed Patients on Day 0 | Initial Number of Exposed (infected but not yet infectious) | 0 | keyword |
 | SIGMA                     | Days Exposed before Infected | Rate of latent individuals Exposed and transported to the infectious stage during each time period | 3 | keyword |
 | DAY_ZERO                  | Date of the First COVID-19 Case | Date of the first COVID-19 case | '13MAR2020'd | keyword |
-| BETA_DECAY                | Daily Reduction (%) of Beta | Factor (%) used for daily reduction of Beta | 0.0 | keyword |
 | ECMO_RATE                 | Percentage of Hospitalized Patients Requiring ECMO | Default percent of total admissions that need ECMO | 0.03 | keyword |
 | DIAL_RATE                 | Percentage of Hospitalized Patients Requiring Dialysis | Default percent of admissions that need Dialysis | 0.05 | keyword |
 | HOSP_LOS                  | Hospital Length of Stay | Average Hospital Length of Stay | 7 OR 0:0:0:0:0:0:1 | keyword |

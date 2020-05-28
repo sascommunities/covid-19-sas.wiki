@@ -104,107 +104,107 @@
 <polygon fill="none" stroke="black" points="8,-484 8,-504 59,-504 59,-484 8,-484"/>
 <text text-anchor="start" x="26.76" y="-489.8" font-family="Times,serif" font-size="14.00">11</text>
 <polygon fill="none" stroke="black" points="59,-484 59,-504 203,-504 203,-484 59,-484"/>
-<text text-anchor="start" x="61.79" y="-489.8" font-family="Times,serif" font-size="14.00">SocialDistancingChange</text>
+<text text-anchor="start" x="74.51" y="-489.8" font-family="Times,serif" font-size="14.00">ISOChangeWindow</text>
 <polygon fill="none" stroke="black" points="203,-484 203,-504 554,-504 554,-484 203,-484"/>
-<text text-anchor="start" x="224.54" y="-489.8" font-family="Times,serif" font-size="14.00">Social Distancing Change (% Reduction from Normal)</text>
+<text text-anchor="start" x="229.78" y="-489.8" font-family="Times,serif" font-size="14.00">Number of Days to rollout Social Distancing Change</text>
 <polygon fill="none" stroke="black" points="554,-484 554,-504 614,-504 614,-484 554,-484"/>
 <text text-anchor="start" x="556.8" y="-489.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-464 8,-484 59,-484 59,-464 8,-464"/>
 <text text-anchor="start" x="26.5" y="-469.8" font-family="Times,serif" font-size="14.00">12</text>
 <polygon fill="none" stroke="black" points="59,-464 59,-484 203,-484 203,-464 59,-464"/>
-<text text-anchor="start" x="73.86" y="-469.8" font-family="Times,serif" font-size="14.00">MarketSharePercent</text>
+<text text-anchor="start" x="61.79" y="-469.8" font-family="Times,serif" font-size="14.00">SocialDistancingChange</text>
 <polygon fill="none" stroke="black" points="203,-464 203,-484 554,-484 554,-464 203,-464"/>
-<text text-anchor="start" x="220.27" y="-469.8" font-family="Times,serif" font-size="14.00">Anticipated Share (%) of Regional Hospitalized Patients</text>
+<text text-anchor="start" x="224.54" y="-469.8" font-family="Times,serif" font-size="14.00">Social Distancing Change (% Reduction from Normal)</text>
 <polygon fill="none" stroke="black" points="554,-464 554,-484 614,-484 614,-464 554,-464"/>
-<text text-anchor="start" x="559.51" y="-469.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="556.8" y="-469.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-444 8,-464 59,-464 59,-444 8,-444"/>
 <text text-anchor="start" x="26.5" y="-449.8" font-family="Times,serif" font-size="14.00">13</text>
 <polygon fill="none" stroke="black" points="59,-444 59,-464 203,-464 203,-444 59,-444"/>
-<text text-anchor="start" x="84.33" y="-449.8" font-family="Times,serif" font-size="14.00">Admission_Rate</text>
+<text text-anchor="start" x="73.86" y="-449.8" font-family="Times,serif" font-size="14.00">MarketSharePercent</text>
 <polygon fill="none" stroke="black" points="203,-444 203,-464 554,-464 554,-444 203,-444"/>
-<text text-anchor="start" x="217.36" y="-449.8" font-family="Times,serif" font-size="14.00">Percentage of Infected Patients Requiring Hospitalization</text>
+<text text-anchor="start" x="220.27" y="-449.8" font-family="Times,serif" font-size="14.00">Anticipated Share (%) of Regional Hospitalized Patients</text>
 <polygon fill="none" stroke="black" points="554,-444 554,-464 614,-464 614,-444 554,-444"/>
 <text text-anchor="start" x="559.51" y="-449.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-424 8,-444 59,-444 59,-424 8,-424"/>
 <text text-anchor="start" x="26.5" y="-429.8" font-family="Times,serif" font-size="14.00">14</text>
 <polygon fill="none" stroke="black" points="59,-424 59,-444 203,-444 203,-424 59,-424"/>
-<text text-anchor="start" x="97.96" y="-429.8" font-family="Times,serif" font-size="14.00">ICUPercent</text>
+<text text-anchor="start" x="84.33" y="-429.8" font-family="Times,serif" font-size="14.00">Admission_Rate</text>
 <polygon fill="none" stroke="black" points="203,-424 203,-444 554,-444 554,-424 203,-424"/>
-<text text-anchor="start" x="235.62" y="-429.8" font-family="Times,serif" font-size="14.00">Percentage of Hospitalized Patients Requiring ICU</text>
+<text text-anchor="start" x="217.36" y="-429.8" font-family="Times,serif" font-size="14.00">Percentage of Infected Patients Requiring Hospitalization</text>
 <polygon fill="none" stroke="black" points="554,-424 554,-444 614,-444 614,-424 554,-424"/>
 <text text-anchor="start" x="559.51" y="-429.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-404 8,-424 59,-424 59,-404 8,-404"/>
 <text text-anchor="start" x="26.5" y="-409.8" font-family="Times,serif" font-size="14.00">15</text>
 <polygon fill="none" stroke="black" points="59,-404 59,-424 203,-424 203,-404 59,-404"/>
-<text text-anchor="start" x="96.01" y="-409.8" font-family="Times,serif" font-size="14.00">VentPErcent</text>
+<text text-anchor="start" x="97.96" y="-409.8" font-family="Times,serif" font-size="14.00">ICUPercent</text>
 <polygon fill="none" stroke="black" points="203,-404 203,-424 554,-424 554,-404 203,-404"/>
-<text text-anchor="start" x="217.47" y="-409.8" font-family="Times,serif" font-size="14.00">Percentage of Hospitalized Patients Requiring Ventilators</text>
+<text text-anchor="start" x="235.62" y="-409.8" font-family="Times,serif" font-size="14.00">Percentage of Hospitalized Patients Requiring ICU</text>
 <polygon fill="none" stroke="black" points="554,-404 554,-424 614,-424 614,-404 554,-404"/>
 <text text-anchor="start" x="559.51" y="-409.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-384 8,-404 59,-404 59,-384 8,-384"/>
 <text text-anchor="start" x="26.5" y="-389.8" font-family="Times,serif" font-size="14.00">16</text>
 <polygon fill="none" stroke="black" points="59,-384 59,-404 203,-404 203,-384 59,-384"/>
-<text text-anchor="start" x="96.79" y="-389.8" font-family="Times,serif" font-size="14.00">FatalityRate</text>
+<text text-anchor="start" x="96.01" y="-389.8" font-family="Times,serif" font-size="14.00">VentPErcent</text>
 <polygon fill="none" stroke="black" points="203,-384 203,-404 554,-404 554,-384 203,-384"/>
-<text text-anchor="start" x="240.87" y="-389.8" font-family="Times,serif" font-size="14.00">Percentage of Hospitalized Patients who will Die</text>
+<text text-anchor="start" x="217.47" y="-389.8" font-family="Times,serif" font-size="14.00">Percentage of Hospitalized Patients Requiring Ventilators</text>
 <polygon fill="none" stroke="black" points="554,-384 554,-404 614,-404 614,-384 554,-384"/>
 <text text-anchor="start" x="559.51" y="-389.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-364 8,-384 59,-384 59,-364 8,-364"/>
 <text text-anchor="start" x="26.5" y="-369.8" font-family="Times,serif" font-size="14.00">17</text>
 <polygon fill="none" stroke="black" points="59,-364 59,-384 203,-384 203,-364 59,-364"/>
-<text text-anchor="start" x="117.39" y="-369.8" font-family="Times,serif" font-size="14.00">plots</text>
+<text text-anchor="start" x="96.79" y="-369.8" font-family="Times,serif" font-size="14.00">FatalityRate</text>
 <polygon fill="none" stroke="black" points="203,-364 203,-384 554,-384 554,-364 203,-364"/>
-<text text-anchor="start" x="313.87" y="-369.8" font-family="Times,serif" font-size="14.00">Display Plots (Yes/No)</text>
+<text text-anchor="start" x="240.87" y="-369.8" font-family="Times,serif" font-size="14.00">Percentage of Hospitalized Patients who will Die</text>
 <polygon fill="none" stroke="black" points="554,-364 554,-384 614,-384 614,-364 554,-364"/>
-<text text-anchor="start" x="556.8" y="-369.8" font-family="Times,serif" font-size="14.00">Character</text>
+<text text-anchor="start" x="559.51" y="-369.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-344 8,-364 59,-364 59,-344 8,-344"/>
 <text text-anchor="start" x="26.5" y="-349.8" font-family="Times,serif" font-size="14.00">18</text>
 <polygon fill="none" stroke="black" points="59,-344 59,-364 203,-364 203,-344 59,-344"/>
-<text text-anchor="start" x="104.03" y="-349.8" font-family="Times,serif" font-size="14.00">N_DAYS</text>
+<text text-anchor="start" x="117.39" y="-349.8" font-family="Times,serif" font-size="14.00">plots</text>
 <polygon fill="none" stroke="black" points="203,-344 203,-364 554,-364 554,-344 203,-344"/>
-<text text-anchor="start" x="303.07" y="-349.8" font-family="Times,serif" font-size="14.00">Number of Days to Project</text>
+<text text-anchor="start" x="313.87" y="-349.8" font-family="Times,serif" font-size="14.00">Display Plots (Yes/No)</text>
 <polygon fill="none" stroke="black" points="554,-344 554,-364 614,-364 614,-344 554,-344"/>
-<text text-anchor="start" x="559.51" y="-349.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="556.8" y="-349.8" font-family="Times,serif" font-size="14.00">Character</text>
 <polygon fill="none" stroke="black" points="8,-324 8,-344 59,-344 59,-324 8,-324"/>
 <text text-anchor="start" x="26.5" y="-329.8" font-family="Times,serif" font-size="14.00">19</text>
 <polygon fill="none" stroke="black" points="59,-324 59,-344 203,-344 203,-324 59,-324"/>
-<text text-anchor="start" x="88.23" y="-329.8" font-family="Times,serif" font-size="14.00">DiagnosedRate</text>
+<text text-anchor="start" x="104.03" y="-329.8" font-family="Times,serif" font-size="14.00">N_DAYS</text>
 <polygon fill="none" stroke="black" points="203,-324 203,-344 554,-344 554,-324 203,-324"/>
-<text text-anchor="start" x="222.79" y="-329.8" font-family="Times,serif" font-size="14.00">Hospitalization Rate Reduction (%) for Underdiagnosis</text>
+<text text-anchor="start" x="303.07" y="-329.8" font-family="Times,serif" font-size="14.00">Number of Days to Project</text>
 <polygon fill="none" stroke="black" points="554,-324 554,-344 614,-344 614,-324 554,-324"/>
 <text text-anchor="start" x="559.51" y="-329.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-304 8,-324 59,-324 59,-304 8,-304"/>
 <text text-anchor="start" x="26.5" y="-309.8" font-family="Times,serif" font-size="14.00">20</text>
 <polygon fill="none" stroke="black" points="59,-304 59,-324 203,-324 203,-304 59,-304"/>
-<text text-anchor="start" x="126.72" y="-309.8" font-family="Times,serif" font-size="14.00">E</text>
+<text text-anchor="start" x="88.23" y="-309.8" font-family="Times,serif" font-size="14.00">DiagnosedRate</text>
 <polygon fill="none" stroke="black" points="203,-304 203,-324 554,-324 554,-304 203,-304"/>
-<text text-anchor="start" x="270.8" y="-309.8" font-family="Times,serif" font-size="14.00">Number of Exposed Patients on Day 0</text>
+<text text-anchor="start" x="222.79" y="-309.8" font-family="Times,serif" font-size="14.00">Hospitalization Rate Reduction (%) for Underdiagnosis</text>
 <polygon fill="none" stroke="black" points="554,-304 554,-324 614,-324 614,-304 554,-304"/>
 <text text-anchor="start" x="559.51" y="-309.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-284 8,-304 59,-304 59,-284 8,-284"/>
 <text text-anchor="start" x="26.5" y="-289.8" font-family="Times,serif" font-size="14.00">21</text>
 <polygon fill="none" stroke="black" points="59,-284 59,-304 203,-304 203,-284 59,-284"/>
-<text text-anchor="start" x="108.44" y="-289.8" font-family="Times,serif" font-size="14.00">SIGMA</text>
+<text text-anchor="start" x="126.72" y="-289.8" font-family="Times,serif" font-size="14.00">E</text>
 <polygon fill="none" stroke="black" points="203,-284 203,-304 554,-304 554,-284 203,-284"/>
-<text text-anchor="start" x="293.95" y="-289.8" font-family="Times,serif" font-size="14.00">Days Exposed before Infected</text>
+<text text-anchor="start" x="270.8" y="-289.8" font-family="Times,serif" font-size="14.00">Number of Exposed Patients on Day 0</text>
 <polygon fill="none" stroke="black" points="554,-284 554,-304 614,-304 614,-284 554,-284"/>
 <text text-anchor="start" x="559.51" y="-289.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-264 8,-284 59,-284 59,-264 8,-264"/>
 <text text-anchor="start" x="26.5" y="-269.8" font-family="Times,serif" font-size="14.00">22</text>
 <polygon fill="none" stroke="black" points="59,-264 59,-284 203,-284 203,-264 59,-264"/>
-<text text-anchor="start" x="94.7" y="-269.8" font-family="Times,serif" font-size="14.00">DAY_ZERO</text>
+<text text-anchor="start" x="108.44" y="-269.8" font-family="Times,serif" font-size="14.00">SIGMA</text>
 <polygon fill="none" stroke="black" points="203,-264 203,-284 554,-284 554,-264 203,-264"/>
-<text text-anchor="start" x="284.21" y="-269.8" font-family="Times,serif" font-size="14.00">Date of the First COVID&#45;19 Case</text>
+<text text-anchor="start" x="293.95" y="-269.8" font-family="Times,serif" font-size="14.00">Days Exposed before Infected</text>
 <polygon fill="none" stroke="black" points="554,-264 554,-284 614,-284 614,-264 554,-264"/>
-<text text-anchor="start" x="570.79" y="-269.8" font-family="Times,serif" font-size="14.00">Date</text>
+<text text-anchor="start" x="559.51" y="-269.8" font-family="Times,serif" font-size="14.00">Numeric</text>
 <polygon fill="none" stroke="black" points="8,-244 8,-264 59,-264 59,-244 8,-244"/>
 <text text-anchor="start" x="26.5" y="-249.8" font-family="Times,serif" font-size="14.00">23</text>
 <polygon fill="none" stroke="black" points="59,-244 59,-264 203,-264 203,-244 59,-244"/>
-<text text-anchor="start" x="86.31" y="-249.8" font-family="Times,serif" font-size="14.00">BETA_DECAY</text>
+<text text-anchor="start" x="94.7" y="-249.8" font-family="Times,serif" font-size="14.00">DAY_ZERO</text>
 <polygon fill="none" stroke="black" points="203,-244 203,-264 554,-264 554,-244 203,-244"/>
-<text text-anchor="start" x="298.02" y="-249.8" font-family="Times,serif" font-size="14.00">Daily Reduction (%) of Beta</text>
+<text text-anchor="start" x="284.21" y="-249.8" font-family="Times,serif" font-size="14.00">Date of the First COVID&#45;19 Case</text>
 <polygon fill="none" stroke="black" points="554,-244 554,-264 614,-264 614,-244 554,-244"/>
-<text text-anchor="start" x="559.51" y="-249.8" font-family="Times,serif" font-size="14.00">Numeric</text>
+<text text-anchor="start" x="570.79" y="-249.8" font-family="Times,serif" font-size="14.00">Date</text>
 <polygon fill="none" stroke="black" points="8,-224 8,-244 59,-244 59,-224 8,-224"/>
 <text text-anchor="start" x="26.5" y="-229.8" font-family="Times,serif" font-size="14.00">24</text>
 <polygon fill="none" stroke="black" points="59,-224 59,-244 203,-244 203,-224 59,-224"/>
